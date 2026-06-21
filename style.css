@@ -1,0 +1,100 @@
+body{
+    margin: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #b4a800;
+    background-image: url('trees-1024x768.jpg');
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+services-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+service-box{
+     background-color: white;
+    width: 247px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transform: transform 0.7s;
+    align-content: center;
+}
+
+button {
+    font: bold 1rem "Lucida Sans", "Lucida Sans Regular", sans-serif;
+    width: 20%;
+    padding: 10px;
+    background-color: #916a00;
+    color: #333;
+    border: solid 2px #333;
+    border-radius: 5px;
+    cursor: pointer;
+    border-radius: 15px;
+  
+}
+
+button:hover {
+    background-color: #3a2600bd;
+ transition: background-color 0.5s ease;
+
+}
+
+
+
+
+
+h6{
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h3{
+    color: #f0f0f0;
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+services-card{
+    background-color: #ffffff;
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+        p {
+            border: 10px solid rgb(73, 54, 2);
+            padding: 10px 50px;
+            position: relative;
+            border-radius: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        p:hover{
+            background-color: rgb(73, 54, 2);
+            color: white;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            
+        }
+
+       nav{
+            background-color: #50361463;
+            padding: 20px 30px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 90px;
+
+
+        }
